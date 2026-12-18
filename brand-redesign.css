@@ -1,0 +1,250 @@
+/* ====================================================================
+   Yoga with Lisa Rose, brand redesign, phase 1 (home + about pages)
+   Loads after style.css and brand-tokens.css. Retheme-only: markup,
+   links, forms and embeds are untouched.
+   ==================================================================== */
+
+/* Re-point the site's existing theme variables at the brand palette so
+   every rule in style.css that already reads var(--text), var(--muted),
+   var(--taupe), var(--bg) etc. retones for free. */
+:root{
+  --bg: var(--paper);
+  --text: var(--espresso);
+  --muted: var(--mocha);
+  --taupe: var(--sand);
+  --black: var(--espresso);
+  --white: var(--paper);
+}
+
+body{ background: var(--paper); color: var(--espresso); }
+
+/* ---------- Section labels (mono, numbered) ---------- */
+.label{ display:block; margin-bottom: 14px; }
+
+/* ---------- Headlines: lowercase Space Grotesk everywhere ---------- */
+h1, h2, h3,
+.display,
+.hero .display,
+.mission h2,
+.bali-retreat-inner h2,
+.membership-inner h2, .teach-banner-inner h2, .corporate-banner-inner h2,
+.founder-inner h2,
+.connect-banner__title,
+.testimonials-title,
+.student-testimonials__title,
+.faq-section__title{
+  font-family: var(--font-sans) !important;
+  font-weight: 300 !important;
+  text-transform: lowercase;
+  letter-spacing: 0.01em;
+}
+
+/* ---------- Header / logo ---------- */
+.site-header{ padding: 20px 0; }
+.brand{
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-sans);
+  font-weight: 300;
+  font-size: 1.3rem;
+  letter-spacing: 0.18em;
+  color: var(--paper) !important;
+}
+.site-header.scrolled .brand{ color: var(--espresso) !important; }
+.brand-mark{
+  height: 26px;
+  width: auto;
+  filter: drop-shadow(0 1px 2px rgba(0,0,0,.35));
+}
+.site-header .main-nav a{ color: var(--paper) !important; font-family: var(--font-mono); letter-spacing: 0.06em; }
+.site-header.scrolled .main-nav a{ color: var(--espresso) !important; }
+.site-header.scrolled{ background: var(--sand) !important; }
+.hamburger-btn span{ background: var(--paper); }
+.site-header.scrolled .hamburger-btn span{ background: var(--espresso); }
+
+.site-header .main-nav a.login-btn,
+.site-header.scrolled .main-nav a.login-btn{
+  background: var(--espresso) !important;
+  border-color: var(--espresso) !important;
+  color: var(--paper) !important;
+  font-family: var(--font-mono);
+}
+.site-header.scrolled .main-nav a.login-btn:hover{
+  background: var(--paper) !important;
+  color: var(--espresso) !important;
+}
+
+.nav-dropdown{ background: var(--paper); }
+.nav-dropdown__group-head{
+  font-family: var(--font-mono);
+  color: var(--mocha);
+  border-bottom-color: var(--line);
+}
+.nav-dropdown__group li{ border-bottom-color: var(--line); }
+.nav-dropdown__group a{
+  font-family: var(--font-mono);
+  color: var(--espresso);
+}
+.nav-dropdown__group a:hover{ color: var(--caramel); }
+
+/* ---------- Buttons ---------- */
+.btn{
+  border-radius: var(--radius-pill);
+  font-family: var(--font-mono);
+  letter-spacing: 0.12em;
+  text-transform: lowercase;
+}
+.btn-dark{
+  background: var(--espresso);
+  color: var(--paper);
+  border: 1px solid var(--espresso);
+}
+.btn-dark:hover{ background: var(--caramel); border-color: var(--caramel); color: var(--espresso); }
+.btn-outline{
+  background: transparent;
+  color: var(--paper);
+  border: 1.5px solid var(--paper);
+}
+.btn-outline:hover{ background: var(--paper); color: var(--espresso); }
+.ig-head .btn-outline{ color: var(--espresso); border-color: var(--espresso); }
+.ig-head .btn-outline:hover{ background: var(--espresso); color: var(--paper); }
+
+/* ---------- Cards / explore grid ---------- */
+.card{ background: var(--sand); border-radius: var(--radius-card); }
+.card-tag{
+  background: var(--espresso);
+  color: var(--paper);
+  font-family: var(--font-mono);
+  letter-spacing: 0.06em;
+  text-transform: lowercase;
+}
+.ig .ig-card{ background: var(--sand); border-radius: var(--radius-card); }
+
+/* ---------- Testimonials ---------- */
+.student-testimonials{ background: var(--espresso); }
+.scard{ background: #342218; border: 1px solid rgba(248,244,239,0.08); border-radius: var(--radius-card); }
+.scard__stars, .stc-dot.active{ color: var(--caramel); }
+.student-testimonials__cta a{ color: var(--caramel); }
+
+.testimonials-inner{ background: var(--sand); border-radius: var(--radius-card); }
+.testimonial-card{ background: var(--paper); border-radius: var(--radius-card); }
+.testimonial-stars{ color: var(--caramel); }
+
+/* ---------- Full-bleed banners: retint overlays to the brand palette ---------- */
+.teach-banner-overlay, .corporate-banner-overlay, .founder-overlay{
+  background: linear-gradient(135deg, rgba(62,42,32,.70) 0%, rgba(62,42,32,.32) 100%);
+}
+/* Membership = community moment: wild rose accent */
+.membership-overlay{
+  background: linear-gradient(135deg, rgba(62,42,32,.66) 0%, rgba(205,166,161,.38) 100%);
+}
+.membership-inner .btn-outline{ border-color: var(--wild-rose); color: var(--paper); }
+.membership-inner .btn-outline:hover{ background: var(--wild-rose); color: var(--espresso); }
+
+/* Bali retreat = Aethera / nature: evergreen accent */
+.bali-retreat-overlay{
+  background: linear-gradient(135deg, rgba(37,62,63,.72) 0%, rgba(37,62,63,.34) 100%);
+}
+.bali-retreat-inner .btn-outline{ border-color: var(--evergreen); color: var(--paper); }
+.bali-retreat-inner .btn-outline:hover{ background: var(--evergreen); color: var(--paper); }
+
+.connect-banner__overlay{
+  background: linear-gradient(90deg, rgba(62,42,32,.75) 0%, rgba(62,42,32,.40) 45%, rgba(62,42,32,.12) 100%);
+}
+
+/* ---------- Footer ---------- */
+.footer-nav{ background: var(--espresso); }
+.footer-nav__site-name{ font-family: var(--font-sans); font-weight: 300; color: var(--paper); text-transform: lowercase; letter-spacing: 0.04em; }
+.footer-nav__tagline{ color: var(--latte); font-family: var(--font-sans); }
+.footer-nav__heading{ font-family: var(--font-mono); color: var(--wild-rose); letter-spacing: 0.14em; }
+.footer-nav__col ul a{ color: var(--latte); font-family: var(--font-sans); }
+.footer-nav__col ul a:hover{ color: var(--paper); }
+.footer-nav__social .icon-btn img{ filter: brightness(0) invert(.85); }
+
+.footer-legal{
+  background: var(--espresso);
+  color: var(--latte);
+  padding: 32px 0 12px;
+  border-top: 1px solid rgba(248,244,239,0.1);
+}
+.footer-legal__definition{
+  max-width: 640px;
+  margin: 0 auto 20px;
+  text-align: center;
+  font-family: var(--font-sans);
+  font-size: var(--text-sm);
+  line-height: 1.7;
+  color: var(--latte);
+}
+.footer-legal__definition strong{
+  font-family: var(--font-mono);
+  color: var(--wild-rose);
+  font-weight: 400;
+  letter-spacing: 0.04em;
+}
+
+.site-footer{
+  background: var(--espresso);
+  border-top: 1px solid rgba(248,244,239,0.1);
+  color: var(--latte);
+}
+.site-footer p{
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+}
+/* Clear of the fixed floating-cta pill, which otherwise sits over the legal line */
+@media (max-width: 600px){
+  .site-footer{ padding-bottom: 72px; }
+}
+
+/* ---------- Standalone card pages: signin, login, signup, create-account, waiver, waitlist ---------- */
+.signin-card, .waiver-card, .sig-card{
+  background: var(--paper);
+  border-radius: var(--radius-card);
+}
+.signin-card h1, .waiver-headline, .waitlist-headline, .signup-headline, .auth-title, .auth-hero h1{
+  font-family: var(--font-sans);
+  font-weight: 300;
+  text-transform: lowercase;
+}
+.waiver-brand, .waitlist-brand{
+  font-family: var(--font-sans);
+  font-weight: 300;
+  color: var(--espresso);
+  letter-spacing: 0.08em;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.auth-submit, .btn-primary{
+  background: var(--espresso) !important;
+  border-radius: var(--radius-pill) !important;
+  font-family: var(--font-mono);
+  text-transform: lowercase;
+  letter-spacing: 0.08em;
+}
+.waiver-eyebrow, .waitlist-eyebrow, .signup-eyebrow, .waiver-section-title, .sig-label, .auth-subtitle{
+  font-family: var(--font-mono);
+  color: var(--mocha);
+}
+
+/* ---------- About page story sections ---------- */
+.story-section{ max-width: 700px; margin: 0 auto; padding: 64px 20px 0; }
+.story-section + .story-section{ padding-top: 48px; }
+.story-section h2{ font-size: clamp(1.5rem, 3vw, 2rem); margin-bottom: 1rem; }
+.story-section p{ line-height: 1.75; margin-bottom: 1.25em; color: var(--espresso); }
+.story-section--welcome{
+  background: var(--sand);
+  border-radius: var(--radius-card);
+  padding: 56px clamp(24px, 6vw, 72px);
+  margin: 64px 20px 0;
+  max-width: 1200px;
+}
+@media (min-width: 760px){
+  .story-section--welcome{ margin: 64px auto 0; }
+}
+.story-section--welcome h2{ margin-bottom: 0.25rem; }
+.story-section--welcome .label{ margin-bottom: 8px; }
+.story-section--welcome p{ max-width: 640px; }

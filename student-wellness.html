@@ -25,9 +25,7 @@
   <meta name="twitter:image" content="https://www.yogawithlisarose.com/images/student-grad.jpg">
   <link rel="canonical" href="https://www.yogawithlisarose.com/student-wellness.html">
   <!-- Fonts (match your vibe) -->
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500;1,700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="style.css" />
+<link rel="stylesheet" href="style.css" />
   <style>
     :root{
       --bg: #efe9dd;          /* warm cream */
@@ -322,6 +320,8 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-dark-32.png" media="(prefers-color-scheme: dark)">
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon/favicon-dark-16.png" media="(prefers-color-scheme: dark)">
   <link rel="apple-touch-icon" sizes="180x180" href="/favicon/favicon-dark-180.png">
+  <link rel="stylesheet" href="brand-tokens.css" />
+  <link rel="stylesheet" href="brand-redesign.css" />
 </head>
 
 <body>
@@ -581,6 +581,18 @@
 </div>
 
   <script src="ga4-events.js"></script>
+
+  <div class="footer-legal">
+    <p class="footer-legal__definition">
+      <strong>wild roses (n.)</strong> People who grow anywhere, from many roots, building a culture of their own and holding space for both their petals and their thorns. A resilient generation.
+    </p>
+  </div>
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="y"></span> Lisa Eshun-Wilson and Associates, LLC, dba Yoga with Lisa Rose. All rights reserved.</p>
+    </div>
+  </footer>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
 
 </body>
 </html>

@@ -21,17 +21,15 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/favicon/favicon-dark-180.png">
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <!-- Adobe Fonts -->
-  <link rel="stylesheet" href="https://use.typekit.net/uwl6zhw.css">
-  
-  
+
 <link rel="stylesheet" href="style.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500;1,700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="brand-tokens.css" />
+  <link rel="stylesheet" href="brand-redesign.css" />
 
 <!-- Open Graph Meta Tags -->
 <meta property="og:title" content="Yoga with Lisa Rose">
 <meta property="og:description" content="Personalized yoga, meditation, and nutrition meeting you where you are.">
-<meta property="og:image" content="https://www.yogawithlisarose.com/images/og-linen.jpg">
+<meta property="og:image" content="https://www.yogawithlisarose.com/images/og-brand-share.jpg">
 <meta property="og:url" content="https://www.yogawithlisarose.com">
 <meta property="og:type" content="website">
 
@@ -39,7 +37,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Yoga with Lisa Rose 🌿">
 <meta name="twitter:description" content="Personalized yoga, meditation, and wellness with Lisa Rose. Move, breathe, and grow with science and spirit.">
-<meta name="twitter:image" content="https://www.yogawithlisarose.com/images/og-linen.jpg">
+<meta name="twitter:image" content="https://www.yogawithlisarose.com/images/og-brand-share.jpg">
 
 <script type="application/ld+json">
 {
@@ -50,7 +48,7 @@
       "@id": "https://www.yogawithlisarose.com/#business",
       "name": "Yoga with Lisa Rose",
       "url": "https://www.yogawithlisarose.com",
-      "logo": "https://www.yogawithlisarose.com/images/logo.png",
+      "logo": "https://www.yogawithlisarose.com/images/logo-mark.svg",
       "image": "https://www.yogawithlisarose.com/images/lisa-rose-san-francisco-yoga-hero.jpg",
       "description": "Yoga classes in San Francisco, CA offering vinyasa, sound bath, private sessions, on-demand classes, corporate wellness, and AI-powered yoga instruction through MindShift AI.",
       "address": {
@@ -124,7 +122,7 @@
   <!-- Header -->
   <header class="site-header">
     <div class="container nav-wrap">
-      <a class="brand" href="index.html">yoga with lisa rose</a>     
+      <a class="brand" href="index.html"><img class="brand-mark" src="images/logo-mark.svg" alt="">yoga with lisa rose</a>
       <nav class="main-nav" aria-label="Primary">
         <ul>
           <li>
@@ -193,6 +191,7 @@
     <div class="hero-overlay" aria-hidden="true"></div>
 
     <div class="hero-inner">
+      <p class="label" style="color:var(--paper);">01 · welcome</p>
       <h1 class="display">
   	Helping you find <em>stillness</em> in a loud world.
       </h1>
@@ -235,7 +234,7 @@
 
 <!-- =================== Explore Section =================== -->
 <section id="explore-cards" class="cards container" aria-label="Explore Yoga with Lisa Rose" style="padding-top:24px;">
-
+  <p class="label">02 · explore</p>
   <div class="cards-row" tabindex="0">
 
     <article class="card">
@@ -319,6 +318,7 @@
 <section class="student-testimonials" aria-label="Student Testimonials">
   <div class="student-testimonials__inner">
 
+    <p class="label" style="color:var(--wild-rose); text-align:center;">03 · community</p>
     <h2 class="student-testimonials__title">what students are saying</h2>
     <p class="student-testimonials__sub">
       Real people, real practice. Here's what our community has to share.
@@ -427,6 +427,7 @@
   <div class="teach-banner-media" style="background-image:url('images/teaching-banner-flipped.jpg')"></div>
   <div class="teach-banner-overlay"></div>
   <div class="teach-banner-inner container">
+    <p class="label" style="color:var(--paper);">04 · in person</p>
     <h2>practice with me in person</h2>
     <p>+ Weekly Vinyasa Flow in Berkeley.</p>
     <p>+ 60 minutes to move and reset.</p>
@@ -440,6 +441,7 @@
   <div class="corporate-banner-media" style="background-image:url('images/corporate-hero.jpg')"></div>
   <div class="corporate-banner-overlay"></div>
   <div class="corporate-banner-inner container">
+    <p class="label" style="color:var(--paper);">05 · corporate</p>
     <h2>corporate wellness</h2>
     <p>+ On-site and virtual team sessions.</p>
     <p>+ Shaped to your space and schedule.</p>
@@ -451,6 +453,7 @@
 <section id="partner-testimonials" class="testimonials-banner" aria-label="Testimonials">
 
   <div class="testimonials-inner">
+    <p class="label">06 · partners</p>
     <h2 class="testimonials-title">partner testimonials</h2>
 
     <div class="testimonials-carousel">
@@ -508,6 +511,7 @@
   </div>
   <div class="bali-retreat-overlay"></div>
   <div class="bali-retreat-inner container">
+    <p class="label" style="color:var(--paper);">07 · retreats · yoga with lisa rose &times; aethera</p>
     <h2>Join Us in Bali</h2>
     <p>+ Canggu, Bali. April 24-30, 2027.</p>
     <p>+ Yogis from around the world.</p>
@@ -524,6 +528,7 @@
   </div>
   <div class="membership-overlay"></div>
   <div class="membership-inner container">
+    <p class="label" style="color:var(--wild-rose);">08 · membership</p>
     <h2>membership perks</h2>
     <p>+ Full access to MindShift AI.</p>
     <p>+ Our full on-demand library.</p>
@@ -543,6 +548,7 @@
   </div>
   <div class="founder-overlay"></div>
   <div class="founder-inner container">
+    <p class="label" style="color:var(--paper);">09 · founder</p>
     <h2>meet the founder</h2>
     <p>
       Dr. Lisa Eshun-Wilson receieved her PhD in Molecular and Cell
@@ -566,7 +572,10 @@
 <!-- =================== Instagram Carousel =================== -->
 <section class="ig card" aria-label="Instagram">
   <div class="ig-head">
-    <h3>you + lisa</h3>
+    <div>
+      <p class="label">10 · social</p>
+      <h3>you + lisa</h3>
+    </div>
     <a class="btn btn-pill btn-outline" href="https://instagram.com/yogawithlisarose/" target="_blank" rel="noopener">
       FIND US ON SOCIAL
     </a>
@@ -620,6 +629,7 @@
   <div class="connect-banner__overlay" aria-hidden="true"></div>
 
   <div class="connect-banner__inner">
+    <p class="label" style="color:var(--paper);">11 · connect</p>
     <h2 class="connect-banner__title">connect with me</h2>
 
     <p class="connect-banner__text">
@@ -658,6 +668,7 @@
 
   <!-- =================== FAQ Section =================== -->
 <section class="faq-section container" aria-label="Frequently Asked Questions">
+  <p class="label" style="text-align:center;">12 · faq</p>
   <h2 class="faq-section__title">Frequently Asked Questions</h2>
 
   <div class="faq-section__list">
@@ -792,8 +803,9 @@
     max-width:800px;
   }
   .faq-section__title{
-    font-family:'Playfair Display', Georgia, serif;
-    font-weight:500;
+    font-family:var(--font-sans);
+    font-weight:300;
+    text-transform:lowercase;
     font-size:2rem;
     text-align:center;
     margin-bottom:2.5rem;
@@ -815,8 +827,8 @@
     gap:1.5rem;
     list-style:none;
     cursor:pointer;
-    font-family:'Playfair Display', Georgia, serif;
-    font-weight:600;
+    font-family:var(--font-sans);
+    font-weight:400;
     font-size:1.25rem;
     line-height:1.4;
     padding:1.15rem 1.25rem;
@@ -1117,9 +1129,14 @@
   </div>
 </div>
 
+  <div class="footer-legal">
+    <p class="footer-legal__definition">
+      <strong>wild roses (n.)</strong> People who grow anywhere, from many roots, building a culture of their own and holding space for both their petals and their thorns. A resilient generation.
+    </p>
+  </div>
   <footer class="site-footer">
     <div class="container">
-      <p>© <span id="y"></span> YOGA WITH LISA ROSE BY LISA ESHUN-WILSON & ASSOCIATES,LLC. / ALL RIGHTS RESERVED</p>
+      <p>© <span id="y"></span> Lisa Eshun-Wilson and Associates, LLC, dba Yoga with Lisa Rose. All rights reserved.</p>
     </div>
   </footer>
 

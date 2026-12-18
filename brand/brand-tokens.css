@@ -1,0 +1,39 @@
+/* Yoga with Lisa Rose brand tokens, v0.3 (December 2026)
+   Fonts are free Google Fonts (SIL Open Font License). */
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500&family=IBM+Plex+Mono:wght@300;400&display=swap');
+
+:root {
+  /* core palette */
+  --latte:     #D9BB9E; /* warm neutral, photo frames, soft backgrounds */
+  --mocha:     #8A5E45; /* secondary text, icons, dividers */
+  --flat-mark: #7A5240; /* the logo mark at small sizes */
+  --espresso:  #3E2A20; /* headlines, body text, dark sections */
+  --paper:     #F8F4EF; /* page background */
+  --sand:      #EFE5D8; /* cards and panels on paper */
+  --line:      #E5D8C8; /* hairlines and borders */
+
+  /* accents, used sparingly */
+  --wild-rose: #CDA6A1; /* community moments only: membership, welcome notes */
+  --evergreen: #253E3F; /* nature, retreats, links to Aethera */
+  --caramel:   #AD8A6B; /* warm highlight, buttons */
+
+  /* type */
+  --font-sans: 'Space Grotesk', system-ui, sans-serif;  /* headlines (300) and body (300 to 400) */
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace; /* labels, schedules, prices, section numbers */
+  --tracking-label: 0.18em;
+
+  /* scale */
+  --text-xs: 0.75rem; --text-sm: 0.875rem; --text-base: 1rem; --text-lg: 1.25rem;
+  --text-xl: 1.75rem; --text-2xl: 2.5rem; --text-3xl: 3.5rem;
+
+  /* shape and space */
+  --radius-card: 14px; --radius-pill: 999px; --radius-tile: 24%;
+  --space-1: 0.5rem; --space-2: 1rem; --space-3: 1.5rem; --space-4: 2.5rem; --space-5: 4rem;
+}
+
+body { background: var(--paper); color: var(--espresso); font-family: var(--font-sans); font-weight: 300; line-height: 1.6; }
+h1, h2, h3 { font-weight: 300; text-transform: lowercase; letter-spacing: 0.01em; line-height: 1.1; }
+.label { font-family: var(--font-mono); font-weight: 300; font-size: var(--text-xs); letter-spacing: var(--tracking-label); text-transform: lowercase; color: var(--mocha); }
+.card { background: var(--sand); border-radius: var(--radius-card); padding: var(--space-3); }
+.btn { background: var(--espresso); color: var(--paper); border-radius: var(--radius-pill); padding: 0.75rem 1.5rem; font-family: var(--font-mono); letter-spacing: 0.12em; text-transform: lowercase; }
+.btn--rose { background: var(--wild-rose); color: var(--espresso); }

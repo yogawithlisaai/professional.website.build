@@ -21,11 +21,10 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/favicon/favicon-dark-180.png">
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <!-- Adobe Fonts -->
-  <link rel="stylesheet" href="https://use.typekit.net/uwl6zhw.css">
 
   <link rel="stylesheet" href="style.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500;1,700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="brand-tokens.css" />
+  <link rel="stylesheet" href="brand-redesign.css" />
 
 <!-- Open Graph Meta Tags -->
 <meta property="og:title" content="About Lisa Eshun-Wilson | PhD Scientist & 1000-Hour Certified Yoga Instructor">
@@ -116,7 +115,7 @@
   <!-- Header -->
   <header class="site-header">
     <div class="container nav-wrap">
-      <a class="brand" href="index.html">yoga with lisa rose</a>
+      <a class="brand" href="index.html"><img class="brand-mark" src="images/logo-mark.svg" alt="">yoga with lisa rose</a>
       <nav class="main-nav" aria-label="Primary">
         <ul>
           <li>
@@ -191,8 +190,41 @@
    </div>
   </section>
 
+  <!-- ==================== the story (brand kit, page 1) ==================== -->
+  <section class="story-section">
+    <p class="label">01 · the story</p>
+    <p>
+      Lisa was born in Bergen, Norway, raised in Los Angeles, and carries Czech and Ghanaian roots. In the 1960s, her grandfathers came from Ghana to study in Prague and fell in love with her grandmothers, two Prague-born women. Lisa's parents were both mixed kids growing up in the '60s and '70s. They became friends young, fell in love, and made a mixed baby, squared. Lisa was born while her mother was studying at the University of Bergen, and after graduation the family moved to Los Angeles.
+    </p>
+    <p>
+      From LA, Lisa went on to Grinnell College in Iowa, earned her PhD at UC Berkeley and completed her postdoc at Scripps Research in La Jolla, CA. Today she moves between the worlds of science and yoga, traveling from Norway to Bali, Saudi Arabia to Singapore, and beyond.
+    </p>
+    <p>
+      Wild roses inspire Lisa because they grow anywhere: without a gardener, in any weather, between many worlds. Growing like that takes intention: building your own culture and way of life, then living in alignment with it even when it breaks the status quo. That is how a wild rose becomes resilient, and how we do too.
+    </p>
+    <p>
+      That is what the brand offers: not a place to fit in, but a place to grow into yourself.
+    </p>
+  </section>
+
+  <!-- ==================== welcome card (brand kit, page 3) ==================== -->
+  <section class="story-section story-section--welcome">
+    <p class="label">02 · welcome</p>
+    <h2>hello, beautiful.</h2>
+    <p>
+      Welcome to the world of Yoga with Lisa Rose. Every class we share is grounded in published neuroscience and practiced with heart: breath, movement and rest designed to calm a busy nervous system, plus talks and recipes that feed your brain as much as your body.
+    </p>
+    <p>
+      Lisa was born in Bergen, raised in Los Angeles, and carries Czech and Ghanaian roots, so she learned early that belonging is something you build. That is what we build here, together: a community rooted in freedom, honesty and care, where your petals and your thorns are both welcome.
+    </p>
+    <p style="margin-bottom:0;">
+      Thank you for growing with us.
+    </p>
+  </section>
+
   <!-- About Content -->
   <section class="intro container" style="max-width:800px;">
+    <p class="label" style="text-align:center;">03 · credentials</p>
     <p style="text-align:center; font-weight:600; margin-bottom:2rem;">
       PhD Scientist, 1000-Hour Certified Yoga Instructor &amp; Founder of Yoga with Lisa Rose
     </p>
@@ -213,8 +245,8 @@ Today, Lisa teaches yoga classes in Berkeley and San Francisco, Vinyasa yoga, pr
 Lisa is also continuing her own training in Berkeley through an ongoing, formal Ashtanga yoga mentorship with Timothy, deepening her practice and teaching in the Ashtanga tradition.
 </p>
 
-<h2 style="font-family:'Playfair Display', Georgia, serif; font-weight:500; font-size:1.6rem; margin:2.5rem 0 1rem; text-align:center;">
-The Story Behind MindShift AI
+<h2 style="font-family:var(--font-sans); font-weight:300; text-transform:lowercase; font-size:1.6rem; margin:2.5rem 0 1rem; text-align:center;">
+the story behind MindShift AI
 </h2>
 
 <p style="margin-bottom: 1.5em; line-height: 1.6; text-align: justify;">
@@ -225,8 +257,8 @@ Lisa is also the creator of MindShift AI, an innovative wellness platform being 
 Her vision is to make personalized, science-backed wellness accessible to people everywhere through technology while preserving the mindfulness and human connection at the heart of yoga.
 </p>
 
-<h2 style="font-family:'Playfair Display', Georgia, serif; font-weight:500; font-size:1.6rem; margin:2.5rem 0 1rem; text-align:center;">
-Expertise You Can Trust
+<h2 style="font-family:var(--font-sans); font-weight:300; text-transform:lowercase; font-size:1.6rem; margin:2.5rem 0 1rem; text-align:center;">
+expertise you can trust
 </h2>
 
 <p style="margin-bottom: 1.5em; line-height: 1.6; text-align: justify;">
@@ -354,9 +386,14 @@ Through every class, retreat, and educational resource, Lisa remains committed t
   </div>
 </div>
 
+<div class="footer-legal">
+    <p class="footer-legal__definition">
+      <strong>wild roses (n.)</strong> People who grow anywhere, from many roots, building a culture of their own and holding space for both their petals and their thorns. A resilient generation.
+    </p>
+  </div>
 <footer class="site-footer">
     <div class="container">
-      <p>© <span id="y"></span> YOGA WITH LISA ROSE BY LISA ESHUN-WILSON & ASSOCIATES,LLC. / ALL RIGHTS RESERVED</p>
+      <p>© <span id="y"></span> Lisa Eshun-Wilson and Associates, LLC, dba Yoga with Lisa Rose. All rights reserved.</p>
     </div>
   </footer>
 

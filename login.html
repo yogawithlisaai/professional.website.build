@@ -35,12 +35,8 @@
 <meta name="twitter:description" content="Personalized yoga, meditation, and wellness with Lisa Rose. Move, breathe, and grow with science and spirit.">
 <meta name="twitter:image" content="https://www.yogawithlisarose.com/images/og-linen.jpg">
   
-  <!-- Fonts / CSS (same as index) -->
-  <link rel="stylesheet" href="https://use.typekit.net/uwl6zhw.css">
-  <link rel="stylesheet" href="style.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500;1,700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
-
-  <style>
+<link rel="stylesheet" href="style.css" />
+<style>
     /* Page-local polish; safe with your existing CSS */
     .auth-hero {
       padding: clamp(48px, 8vw, 96px) 0;
@@ -79,12 +75,15 @@
       .auth-grid { grid-template-columns: 1fr; }
     }
   </style>
+  <link rel="stylesheet" href="brand-tokens.css" />
+  <link rel="stylesheet" href="brand-redesign.css" />
 </head>
 
 <body>
   <!-- Header -->
   <header class="site-header">
     <div class="container nav-wrap">
+      <a class="brand" href="index.html"><img class="brand-mark" src="images/logo-mark.svg" alt="">yoga with lisa rose</a>
       <nav class="main-nav" aria-label="Primary">
         <ul>
           <li>
@@ -312,9 +311,14 @@
   </div>
 </div>
 
+  <div class="footer-legal">
+    <p class="footer-legal__definition">
+      <strong>wild roses (n.)</strong> People who grow anywhere, from many roots, building a culture of their own and holding space for both their petals and their thorns. A resilient generation.
+    </p>
+  </div>
 <footer class="site-footer">
     <div class="container">
-      <p>© <span id="y"></span>, YOGA WITH LISA ROSE BY LISA ESHUN-WILSON &amp; ASSOCIATES, LLC / ALL RIGHTS RESERVED</p>
+      <p>© <span id="y"></span> Lisa Eshun-Wilson and Associates, LLC, dba Yoga with Lisa Rose. All rights reserved.</p>
     </div>
   </footer>
 
