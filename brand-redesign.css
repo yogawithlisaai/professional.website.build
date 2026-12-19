@@ -21,13 +21,10 @@ body{ background: var(--paper); color: var(--espresso); }
 /* ---------- Section labels (mono, numbered) ---------- */
 .label{ display:block; margin-bottom: 14px; }
 
-/* #explore-cards has no text block below the label, and the section's
-   own .cards padding:48px 0 zeroes out .container's side padding, so
-   on phones the label sits flush against the screen edge. Center it
-   there only; desktop is unaffected. */
-@media (max-width: 600px){
-  #explore-cards .label{ text-align: center; }
-}
+/* #explore-cards is plain .cards.container, which never centers text,
+   unlike the other sections' labels; match them at every width. This
+   also fixed the phone-only flush-left-edge bug the rule started as. */
+#explore-cards .label{ text-align: center; }
 
 /* ---------- Headlines: lowercase Space Grotesk everywhere ---------- */
 h1, h2, h3,
