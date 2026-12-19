@@ -23,26 +23,28 @@
 <meta property="og:image" content="https://www.yogawithlisarose.com/images/lisa-rose-backbend-retreat.jpg">
 <meta name="twitter:card" content="summary">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,300;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="brand-tokens.css" />
+<link rel="stylesheet" href="brand-redesign.css" />
 
 <style>
   :root {
-    /* Pulled from the email signature */
-    --ink:        #15170F;   /* footer band, body text */
-    --ink-soft:   #3D4236;
-    --cream:      #F3F1EB;   /* signature card background */
-    --cream-warm: #EAE7DE;
-    --sage:       #8FAE85;   /* the script name, labels, rules */
-    --sage-deep:  #6B8A61;
-    --sage-pale:  #C3D4BC;
+    /* Repointed to the brand kit palette so every rule below retones for
+       free; names kept as-is to avoid rewriting each declaration. */
+    --ink:        var(--espresso);  /* footer band, body text */
+    --ink-soft:   var(--mocha);
+    --cream:      var(--paper);     /* page and card background */
+    --cream-warm: var(--sand);
+    --sage:       var(--espresso);  /* button outlines, rules */
+    --sage-deep:  var(--espresso);  /* headings */
+    --sage-pale:  var(--latte);
 
-    --display: 'Cormorant Garamond', Georgia, serif;
-    --body:    'Inter', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    --display: var(--font-sans);
+    --body:    var(--font-sans);
 
     --measure: 27rem;
   }
+
+  h1, h2 { text-transform: lowercase; }
 
   * { box-sizing: border-box; }
   html { -webkit-text-size-adjust: 100%; }
@@ -88,8 +90,8 @@
 
   .name {
     font-family: var(--display);
-    font-style: italic;
     font-weight: 300;
+    letter-spacing: 0.01em;
     font-size: clamp(2rem, 9vw, 2.5rem);
     line-height: 1.05;
     color: var(--sage-deep);
@@ -116,8 +118,8 @@
 
   .group-title {
     font-family: var(--display);
-    font-style: italic;
-    font-weight: 400;
+    font-weight: 300;
+    letter-spacing: 0.01em;
     font-size: 1.3rem;
     color: var(--sage-deep);
     margin: 0 0 0.25rem;
@@ -141,8 +143,11 @@
     background: transparent;
     color: var(--ink);
     text-decoration: none;
-    font-size: 0.95rem;
-    font-weight: 500;
+    font-family: var(--font-mono);
+    font-size: 0.85rem;
+    font-weight: 400;
+    letter-spacing: 0.06em;
+    text-transform: lowercase;
     text-align: center;
     transition: background-color 150ms ease, color 150ms ease;
   }
@@ -184,7 +189,7 @@
     content: "";
     position: absolute;
     inset: 0;
-    background: linear-gradient(180deg, rgba(21,23,15,0.35) 0%, rgba(21,23,15,0.55) 100%);
+    background: linear-gradient(180deg, rgba(37,62,63,0.40) 0%, rgba(37,62,63,0.70) 100%);
   }
 
   .retreat:hover, .retreat:focus-visible { border-color: var(--sage-deep); }
@@ -198,16 +203,18 @@
 
   .retreat-when {
     display: block;
-    color: var(--sage);
+    color: var(--cream-warm);
+    font-family: var(--font-mono);
     font-size: 0.78rem;
     letter-spacing: 0.06em;
+    text-transform: lowercase;
     margin-bottom: 0.45rem;
   }
 
   .retreat-title {
     font-family: var(--display);
-    font-style: italic;
-    font-weight: 400;
+    font-weight: 300;
+    letter-spacing: 0.01em;
     font-size: 1.7rem;
     line-height: 1.15;
     color: var(--cream);
@@ -229,8 +236,10 @@
   .band-inner { max-width: var(--measure); margin: 0 auto; }
 
   .band-name {
+    font-family: var(--font-mono);
     font-size: 0.78rem;
     letter-spacing: 0.14em;
+    text-transform: lowercase;
     color: var(--sage-pale);
     margin: 0 0 1.1rem;
   }
@@ -252,8 +261,8 @@
     transition: background-color 150ms ease;
   }
 
-  .socials a:hover, .socials a:focus-visible { background: rgba(143, 174, 133, 0.22); }
-  .socials img { width: 1.1rem; height: 1.1rem; object-fit: contain; }
+  .socials a:hover, .socials a:focus-visible { background: rgba(62, 42, 32, 0.15); }
+  .socials img { width: 1.1rem; height: 1.1rem; object-fit: contain; filter: brightness(0) invert(.85); }
 
   .contact { font-size: 0.82rem; line-height: 1.9; margin: 0 0 1.25rem; }
   .contact a { color: var(--sage-pale); text-decoration: none; }
@@ -262,10 +271,22 @@
   .colophon {
     font-size: 0.72rem;
     line-height: 1.7;
-    color: rgba(243, 241, 235, 0.55);
+    color: rgba(248, 244, 239, 0.55);
     margin: 0;
   }
   .colophon a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+
+  /* ---------- Brand header ---------- */
+
+  .bio-brand {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 1.75rem;
+  }
+  /* This page has no photo hero, so .brand's default paper-on-paper
+     color (set for the site's transparent header) would be invisible
+     here; force it espresso, the same fix used on membership.html. */
+  .brand { color: var(--espresso) !important; font-size: 1.05rem; text-decoration: none; }
 
   /* ---------- Quality floor ---------- */
 
@@ -289,6 +310,10 @@
 <body>
 
 <main class="page">
+
+  <div class="bio-brand">
+    <a class="brand" href="index.html"><img class="brand-mark" src="images/logo-mark.svg" alt="">yoga with lisa rose</a>
+  </div>
 
   <header class="masthead">
     <img class="portrait" src="images/lisa-rose-backbend-retreat.jpg" alt="Lisa Eshun-Wilson">
@@ -322,7 +347,7 @@
     <h2 class="group-title">Work with me</h2>
     <nav class="links" aria-label="Paid offerings">
       <a class="btn" href="https://classes.yogawithlisarose.com/book" target="_blank" rel="noopener noreferrer">Book a 30-minute call</a>
-      <a class="btn btn-solid" href="https://classes.yogawithlisarose.com/book">Book a private session</a>
+      <a class="btn" href="https://classes.yogawithlisarose.com/book">Book a private session</a>
       <a class="btn" href="https://www.yogawithlisarose.com/corporate-packages.html">Corporate and team wellness</a>
       <a class="btn" href="https://wa.me/message/5DKVCA62VDCEH1" target="_blank" rel="noopener noreferrer">Message me on WhatsApp</a>
     </nav>
@@ -333,7 +358,7 @@
     <nav class="links" aria-label="Community">
       <a class="btn" href="submit-review.html">Leave a review</a>
       <a class="btn" href="https://www.paypal.com/ncp/payment/4RPRDYNM3L252" target="_blank" rel="noopener noreferrer">Make a donation</a>
-      <a class="btn" href="https://classes.yogawithlisarose.com/library">Subscribe to the class library</a>
+      <a class="btn btn-solid" href="https://classes.yogawithlisarose.com/library">Subscribe for more</a>
       <a class="btn" href="philosophy.html">My story and why I teach</a>
     </nav>
   </section>
