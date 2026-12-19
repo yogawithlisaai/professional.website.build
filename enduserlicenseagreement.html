@@ -302,10 +302,26 @@ Website: <a href="https://www.yogawithlisarose.com">yogawithlisarose.com</a></p>
   </div>
 <footer class="site-footer">
     <div class="container">
-      <p>© <span id="y"></span> Lisa Eshun-Wilson and Associates, LLC, dba Yoga with Lisa Rose. All rights reserved.</p>
+      <div class="footer-newsletter newsletter-unit">
+      <p class="footer-newsletter__label">the wild roses letter</p>
+      <p class="footer-newsletter__line">Free classes, retreat news and neurowellness notes, straight to your inbox.</p>
+      <form class="footer-newsletter__form" data-newsletter-form data-source="footer" novalidate>
+        <div class="footer-newsletter__row">
+          <label class="visually-hidden" for="footer-newsletter-email">Email address</label>
+          <input type="email" id="footer-newsletter-email" name="email" class="footer-newsletter__input" placeholder="your email" required autocomplete="email">
+          <input type="text" name="company" class="newsletter-hp visually-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button type="submit" class="footer-newsletter__btn">subscribe</button>
+        </div>
+        <p class="footer-newsletter__fine">No spam. Unsubscribe anytime. <a href="https://www.yogawithlisarose.com/privacy.html">Privacy policy</a>.</p>
+      </form>
+      <p class="footer-newsletter__success js-newsletter-success" role="status" hidden>You&#39;re in. Welcome to the wild roses.</p>
+      <p class="footer-newsletter__error js-newsletter-error" role="alert" hidden></p>
+    </div>
+    <p>© <span id="y"></span> Lisa Eshun-Wilson and Associates, LLC, dba Yoga with Lisa Rose. All rights reserved.</p>
     </div>
   </footer>
 
 <script src="nav.js"></script>
+<script src="newsletter.js"></script>
 </body>
 </html>
