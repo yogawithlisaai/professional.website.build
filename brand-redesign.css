@@ -21,6 +21,14 @@ body{ background: var(--paper); color: var(--espresso); }
 /* ---------- Section labels (mono, numbered) ---------- */
 .label{ display:block; margin-bottom: 14px; }
 
+/* #explore-cards has no text block below the label, and the section's
+   own .cards padding:48px 0 zeroes out .container's side padding, so
+   on phones the label sits flush against the screen edge. Center it
+   there only; desktop is unaffected. */
+@media (max-width: 600px){
+  #explore-cards .label{ text-align: center; }
+}
+
 /* ---------- Headlines: lowercase Space Grotesk everywhere ---------- */
 h1, h2, h3,
 .display,
@@ -52,6 +60,10 @@ h1, h2, h3,
   color: var(--paper) !important;
 }
 .site-header.scrolled .brand{ color: var(--espresso) !important; }
+/* .topbar pages (membership, submit-review) sit on the paper background
+   from the start, with no photo hero and no .scrolled state, so the
+   header's default paper-on-paper .brand color is invisible there. */
+.topbar .brand{ color: var(--espresso) !important; }
 .brand-mark{
   height: 26px;
   width: auto;
